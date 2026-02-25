@@ -2,7 +2,7 @@ import mysql from "mysql2";
 const connection = mysql.createConnection({
     host: "localhost",
     user: "root",
-    password: "Kssantana@11", //sua senha do MYSQL
+    password: "", //sua senha do MYSQL!!!!    
     database: "db_tesla" // nome do seu banco de dados
 })
 
